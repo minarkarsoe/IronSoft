@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KeypadApp", "KeypadApp\KeypadApp.csproj", "{9689406A-C0C6-60FE-B286-0022405E0B4F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B} = {E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "KeypadLibrary", "KeypadLibrary\KeypadLibrary.vcxproj", "{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9689406A-C0C6-60FE-B286-0022405E0B4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9689406A-C0C6-60FE-B286-0022405E0B4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9689406A-C0C6-60FE-B286-0022405E0B4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9689406A-C0C6-60FE-B286-0022405E0B4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}.Debug|Any CPU.Build.0 = Debug|x64
+		{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}.Release|Any CPU.ActiveCfg = Release|x64
+		{E874AFAD-3184-455C-A1CC-5BE0C9FDEF0B}.Release|Any CPU.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ECEFD9E7-C0F9-4BFD-AB4D-3C5A21AA740C}
+	EndGlobalSection
+EndGlobal
